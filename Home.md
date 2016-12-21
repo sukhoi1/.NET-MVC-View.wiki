@@ -7,6 +7,7 @@
 
 
 * **Inline Functions**: method/property/field of _cshtml class:
+     * **Bonus: @functions (C# code reuse only, no markup) vs @helper (razor syntax reuse)**;
 
 > Debugger ->: <p>The value of the <code>HelloMessage</code> method: @HelloMessage("James")</p> (the _cshtml class will be highlighted). In the same way WebPageBase class contains Layout property.
 
@@ -32,4 +33,3 @@
 * **Child Action Method**:
      * **Child action** - a controller action that you could invoke from the view using the Html.Action helper;
      * [ChildActionOnly];
-* **Bonus: @functions vs @helper**
