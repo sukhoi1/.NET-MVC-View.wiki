@@ -23,6 +23,7 @@
      * Don't mix sections with the rest of view; place at the top or bottom;
 
 * **Partial view**:
+     * Do not call action method (no business logic = no logic from controller);
      * From another controller: @Html.Partial("../Controller/View", model);
      * From another controller: @Html.Partial("~/Views/Controller/View.cshtml", model);
      * From another controller: @Html.Action("action", "controller", parameters);
