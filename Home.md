@@ -15,6 +15,8 @@
 > @{ Layout = null; }
 
 * Section
+     * @section Header { ... }
+     * @RenderSection("Header")
      * Optional Section
 * Partial view
 * Strongly Typed Partial View
