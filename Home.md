@@ -16,7 +16,7 @@
      * @section Header { ... };
      * @RenderSection("Header") and IsSectionDefined("Header");
      * Optional Section;
-     * [RenderSection reference can only exist in Layout, while section definition should be in the view](http://stackoverflow.com/questions/7808377/the-file-views-position-edit-cshtml-cannot-be-requested-directly-because-it); 
+     * [RenderSection reference can only exist in Layout, while section definition should be in the view](http://stackoverflow.com/questions/7808377/the-file-views-position-edit-cshtml-cannot-be-requested-directly-because-it), we **can not** set up **section reference** and **section body** in the same view; 
      * Don't mix sections with the rest of view; place at the top or bottom;
 
 * Partial view
