@@ -11,13 +11,14 @@
      * Can Layout wrap partial view? 
      * SO: http://stackoverflow.com/questions/24515187/can-an-asp-net-mvc-partialview-have-a-layout 
      * Proper path: Layout = "~/Views/Shared/_LayoutForPartial.cshtml";
-
 > @{ Layout = null; }
 
-* Section
-     * @section Header { ... }
-     * @RenderSection("Header")
-     * Optional Section
+* Section:
+     * @section Header { ... };
+     * @RenderSection("Header");
+     * Optional Section;
+     * There is a convention to define sections at either begin or end of the view;
+
 * Partial view
 * Strongly Typed Partial View
 * Child Action Method
