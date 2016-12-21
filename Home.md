@@ -9,6 +9,7 @@
 
 * Layout:
      * Can Layout wrap partial view? 
-     * SO: http://stackoverflow.com/questions/24515187/can-an-asp-net-mvc-partialview-have-a-layout
+     * SO: http://stackoverflow.com/questions/24515187/can-an-asp-net-mvc-partialview-have-a-layout 
+     * Proper path: Layout = "~/Views/Shared/_LayoutForPartial.cshtml";
 
 > @{ Layout = null; }
