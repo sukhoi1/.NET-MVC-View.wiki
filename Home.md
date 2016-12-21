@@ -17,7 +17,7 @@
      * @section Header { ... };
      * @RenderSection("Header");
      * Optional Section;
-     * There is a convention to define sections at either begin or end of the view;
+     * Don't mix sections with the rest of view; place at the top or bottom;
 
 * Partial view
 * Strongly Typed Partial View
