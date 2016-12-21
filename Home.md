@@ -3,5 +3,6 @@
 > Debugger ->: <p>The value of the <code>HelloMessage</code> method: @HelloMessage("James")</p> (the _cshtml class will be highlighted). In the same way WebPageBase class contains Layout property.
 
 * Layout:
+     * Can Layout wrap partial view?
 
 > @{ Layout = null; }
