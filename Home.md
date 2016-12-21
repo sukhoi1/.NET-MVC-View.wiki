@@ -13,7 +13,7 @@
      * Proper path: Layout = "~/Views/Shared/_LayoutForPartial.cshtml";
 > @{ Layout = null; }
 
-* **Section**:
+* **Layout - Section**:
      * @section Header { ... };
      * @RenderSection("Header") and IsSectionDefined("Header");
      * Optional Section;
