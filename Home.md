@@ -13,3 +13,7 @@
      * Proper path: Layout = "~/Views/Shared/_LayoutForPartial.cshtml";
 
 > @{ Layout = null; }
+
+* Partial view
+* Strongly Typed Partial View
+* Child Action Method
