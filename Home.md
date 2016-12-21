@@ -32,3 +32,4 @@
 * **Child Action Method**:
      * **Child action** - a controller action that you could invoke from the view using the Html.Action helper;
      * [ChildActionOnly];
+* **Bonus: @functions vs @helper**
