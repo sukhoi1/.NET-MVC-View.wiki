@@ -24,7 +24,7 @@
 
 * **Partial view**:
      * Partial view from another controller: @Html.Partial("../Controller/View", model);
-     * Partial view from another controller: @Html.Action("action", "controller", parameters);
+     * Partial view from another controller: @Html.Partial("~/Views/Controller/View.cshtml", model);
      * Partial view from another controller: @Html.Action("action", "controller", parameters);
 * Strongly Typed Partial View
 * Child Action Method
