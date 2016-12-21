@@ -23,5 +23,8 @@
      * Don't mix sections with the rest of view; place at the top or bottom;
 
 * Partial view
+     * Partial view from another controller: @Html.Partial("../Controller/View", model);
+     * Partial view from another controller: @Html.Action("action", "controller", parameters);
+     * Partial view from another controller: @Html.Action("action", "controller", parameters);
 * Strongly Typed Partial View
 * Child Action Method
