@@ -1,4 +1,4 @@
-Common notes: Layout is a property of the class, but page title is stored as a ViewBag.Title;
+**Common notes**: Layout is a property of the class, but page title is stored as a ViewBag.Title;
 
 ***
 
