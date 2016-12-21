@@ -22,7 +22,7 @@
      * [RenderSection reference can only exist in Layout, while section definition should be in the view](http://stackoverflow.com/questions/7808377/the-file-views-position-edit-cshtml-cannot-be-requested-directly-because-it), we **can not** set up **section reference** and **section body** in the same view (otherwise an exception will be thrown) <- strange, inconvenient; 
      * Don't mix sections with the rest of view; place at the top or bottom;
 
-* Partial view:
+* **Partial view**:
      * Partial view from another controller: @Html.Partial("../Controller/View", model);
      * Partial view from another controller: @Html.Action("action", "controller", parameters);
      * Partial view from another controller: @Html.Action("action", "controller", parameters);
