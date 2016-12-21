@@ -15,7 +15,7 @@
 
 * **Section**:
      * @section Header { ... };
-     * @RenderSection("Header");
+     * @RenderSection("Header") and IsSectionDefined("Header");
      * Optional Section;
      * Don't mix sections with the rest of view; place at the top or bottom;
 
