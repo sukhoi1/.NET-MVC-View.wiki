@@ -1,6 +1,7 @@
 **Common notes**: Layout is a property of the class, but page title is stored as a ViewBag.Title (is used in Layout page default MVC project: `<title>@ViewBag.Title - My ASP.NET Application</title>`).
 
 **Action Link** - [How to specify controller in ActionLink html helper in C#](http://stackoverflow.com/a/6842689);
+> @Html.ActionLink("Back", "Index", new { controller = "Home" })
 
 ***
 
