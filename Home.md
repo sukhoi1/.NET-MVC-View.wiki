@@ -1,0 +1,1 @@
+* Inline Functions: static method/property/field of _cshtml class;
