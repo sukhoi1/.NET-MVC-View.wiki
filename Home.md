@@ -1,4 +1,4 @@
-Common notes: Layout is a property of the class;
+Common notes: Layout is a property of the class, but page title is stored as a ViewBag.Title;
 
 * **Inline Functions**: method/property/field of _cshtml class:
 
