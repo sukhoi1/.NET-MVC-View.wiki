@@ -26,5 +26,6 @@
      * From another controller: @Html.Partial("../Controller/View", model);
      * From another controller: @Html.Partial("~/Views/Controller/View.cshtml", model);
      * From another controller: @Html.Action("action", "controller", parameters);
-* Strongly Typed Partial View
-* Child Action Method
+     * Strongly typed partial view;
+* **Child Action Method**:
+     * [Child Action Only];
