@@ -30,5 +30,5 @@
      * **View**: No @model at the top;
      * Strongly typed view;
 * **Child Action Method**:
-     * a child action is a controller action that you could invoke from the view using the Html.Action helper;
+     * **Child action** - a controller action that you could invoke from the view using the Html.Action helper;
      * [ChildActionOnly];
