@@ -8,8 +8,7 @@
 > Debugger ->: <p>The value of the <code>HelloMessage</code> method: @HelloMessage("James")</p> (the _cshtml class will be highlighted). In the same way WebPageBase class contains Layout property.
 
 * **Layout**:
-     * Can Layout wrap partial view? 
-     * SO: http://stackoverflow.com/questions/24515187/can-an-asp-net-mvc-partialview-have-a-layout 
+     * [Layout for partial view](http://stackoverflow.com/questions/24515187/can-an-asp-net-mvc-partialview-have-a-layout);
      * Proper path: Layout = "~/Views/Shared/_LayoutForPartial.cshtml";
 > @{ Layout = null; }
 
