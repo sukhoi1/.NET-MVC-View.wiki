@@ -15,6 +15,7 @@
 > @{ Layout = null; }
 
 * Section
+     * Optional Section
 * Partial view
 * Strongly Typed Partial View
 * Child Action Method
