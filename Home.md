@@ -1,3 +1,3 @@
 * Inline Functions: static method/property/field of _cshtml class;
 
-> <p>The value of the <code>HelloMessage</code> method: @HelloMessage("James")</p>
+> Debugger ->: <p>The value of the <code>HelloMessage</code> method: @HelloMessage("James")</p> (the _cshtml class will be highlighted).
