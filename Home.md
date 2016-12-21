@@ -27,7 +27,7 @@
      * From another controller: @Html.Partial("../Controller/View", model);
      * From another controller: @Html.Partial("~/Views/Controller/View.cshtml", model);
      * From another controller: @Html.Action("action", "controller", parameters);
-     * A view, but no @model;
+     * **View**: No @model at the top;
      * Strongly typed partial view;
 * **Child Action Method**:
      * a child action is a controller action that you could invoke from the view using the Html.Action helper;
