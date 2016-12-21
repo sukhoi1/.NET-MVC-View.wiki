@@ -28,4 +28,4 @@
      * From another controller: @Html.Action("action", "controller", parameters);
      * Strongly typed partial view;
 * **Child Action Method**:
-     * [Child Action Only];
+     * [ChildActionOnly];
