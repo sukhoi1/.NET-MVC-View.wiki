@@ -20,7 +20,7 @@
 > @{ Layout = null; }
 
 * **Layout - Section**:
-     * @RenderBody;
+     * @RenderBody();
      * @section Header { ... };
      * @RenderSection("Header") and IsSectionDefined("Header");
      * **Optional section**: @RenderSection("Header", false);
