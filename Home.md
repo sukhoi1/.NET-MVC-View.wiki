@@ -35,4 +35,4 @@
      * Strongly typed view;
 * **Child Action Method**:
      * **Child action** - a controller action that you could invoke from the view using the Html.Action helper;
-     * [ChildActionOnly];
+     * [ChildActionOnly] - a method marked with this attribute can not be called from a controller directly, it can be called only indirectly from a view;
