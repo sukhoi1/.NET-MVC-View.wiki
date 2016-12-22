@@ -3,6 +3,8 @@
 **Action Link** - [How to specify controller in ActionLink html helper in C#](http://stackoverflow.com/a/6842689);
 > @Html.ActionLink("Back", "Index", new { controller = "Home" })
 
+* **DevExpress** - since FE + BE model matches Web.API RESTful projects better (there should be plugins which can substitute client js-code by server logic).
+
 ***
 
 
